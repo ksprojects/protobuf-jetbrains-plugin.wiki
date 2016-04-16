@@ -1,21 +1,12 @@
-| #  | Feature                      | Status        | Release |
+| #  | Feature                      | Status        | Release          |
 |----|------------------------------|---------------|------------------|
-| 1  | Syntax Highlighting          | Done          | [0.1.0](https://github.com/protostuff/protostuff-jetbrains-plugin/releases/tag/protostuff-jetbrains-plugin-0.1.0)  |
-| 2  | Structure View               | In Progress   | Planned to 0.2.0, April 2016 |
-| 3  | Search                       |               |                  |
-| 4  | Refactorings                 |               |                  |
-| 4  | Code Formatting              |               | Planned to 0.3.0, May 2016                 |
+| 1  | Syntax Highlighting          | Done          | 0.1.0            |
+| 2  | Structure View               | Done          | 0.2.0            |
+| 3  | Brace Matching               | Done          | 0.2.0            |
+| 4  | Commenter                    | Done          | 0.2.0            |
+| 5  | Code Formatting              | In progress   | Planned to 0.3.0 |
+| 6  | Inspection: tags numbers     | In progress   | Planned to 0.3.0 |
+| 7  | Search                       |               |                  |
+| 8  | Refactorings                 |               |                  |
 
-## Syntax Highligh
-
-- [x] strings
-- [x] numbers
-- [x] comments
-- [x] keywords
-- [x] enum constants 
-- [x] scalar value types (currently they are not keywords)
-- [x] color settings
-
-## Structure View
-
-TBD.
+Need more? Please create an issue or vote for existing one.
