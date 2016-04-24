@@ -4,8 +4,8 @@
 | 2  | Structure View               | Done          | 0.2.0            |
 | 3  | Brace Matching               | Done          | 0.2.0            |
 | 4  | Commenter                    | Done          | 0.2.0            |
-| 5  | Code Formatting              | In progress   | Planned to 0.3.0 |
-| 6  | Inspection: tags numbers     | In progress   | Planned to 0.3.0 |
+| 5  | Code Formatting              | Testing       | 0.3.0            |
+| 6  | Inspection: tags numbers     | In progress   | Planned to 0.4.0 |
 | 7  | Search                       |               |                  |
 | 8  | Refactorings                 |               |                  |
 
