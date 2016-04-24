@@ -6,3 +6,4 @@
 - https://github.com/antlr/jetbrains-plugin-sample
 - https://bintray.com/antlr/maven
 - https://github.com/JetBrains/gradle-intellij-plugin
+- [IntelliJ IDEA Open API and Plugin Development](https://intellij-support.jetbrains.com/hc/en-us/community/topics/200366979-IntelliJ-IDEA-Open-API-and-Plugin-Development)
