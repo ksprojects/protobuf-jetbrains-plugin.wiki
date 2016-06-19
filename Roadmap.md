@@ -1,6 +1,6 @@
 | #  | Feature                                                 | Status             | Release          |
 |----|---------------------------------------------------------|--------------------|------------------|
-| 1  | Syntax Highlighting                                     | :white_check_mark: | 0.1.0            |
+| 1  | Syntax Highlighting                                     | :white_check_mark: 0.1.0            |
 | 2  | Structure View                                          | :white_check_mark: | 0.2.0            |
 | 3  | Brace Matching                                          | :white_check_mark: | 0.2.0            |
 | 4  | Commenter                                               | :white_check_mark: | 0.2.0            |
