@@ -7,9 +7,9 @@
 | 5  | Code Formatting                                         | :white_check_mark: | 0.3.0            |
 | 6  | **Resolving references**                                | :white_check_mark: | 0.4.0            |
 | 7  | Find Usages                                             | :white_check_mark: | 0.4.0            |
-|    | Inspection: tags numbers                                |                    |                  |
-|    | Type Search (Ctrl+N)                                    |                    |                  |
-|    | Rename refactoring                                      |                    |                  |
+|    | Inspection: tags numbers                                | :cherries:         |                  |
+|    | Type Search (Ctrl+N)                                    | :cherries:         |                  |
+|    | Rename refactoring                                      | :cherries:         |                  |
 |    | Reference completion                                    |                    |                  |
 |    | Keyword completion                                      |                    |                  |
 |    | Options reference resolving                             |                    |                  |
@@ -17,3 +17,5 @@
 |    | Include comments in structure view element popup        |                    |                  |
 
 Need more? Please create an issue or vote for the existing one.
+
+* :cherries: - features currently in development
