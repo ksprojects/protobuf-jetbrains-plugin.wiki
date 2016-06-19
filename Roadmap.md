@@ -1,3 +1,5 @@
+Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
+
 | #  | Feature                                                 |                    | Release          |
 |----|---------------------------------------------------------|--------------------|------------------|
 | 1  | Syntax Highlighting                                     | :white_check_mark: | 0.1.0            |
