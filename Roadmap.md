@@ -7,9 +7,9 @@
 | 5  | Code Formatting                                         | :white_check_mark: | 0.3.0            |
 | 6  | **Resolving references**                                | :white_check_mark: | 0.4.0            |
 | 7  | Find Usages                                             | :white_check_mark: | 0.4.0            |
-|    | Inspection: tags numbers                                | :cherries:         |                  |
+|    | Inspection: tags numbers                                |                    |                  |
 |    | Type Search (Ctrl+N)                                    | :cherries:         |                  |
-|    | Rename refactoring                                      | :cherries:         |                  |
+|    | Rename refactoring                                      |                    |                  |
 |    | Reference completion                                    |                    |                  |
 |    | Keyword completion                                      |                    |                  |
 |    | Options reference resolving                             |                    |                  |
