@@ -17,6 +17,7 @@ Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 |    | Options reference resolving                             |                    |                  |
 |    | Unresolved reference errors                             |                    |                  |
 |    | Include comments in structure view element popup        |                    |                  |
+|    | Custom proto lookup path(s) (option `-I` of `protoc`)   | :cherries:         |                  |
 
 Need more? Please create an issue or vote for the existing one.
 
