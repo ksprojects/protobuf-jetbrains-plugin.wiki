@@ -24,4 +24,5 @@ Need more? Please create an issue or vote for the existing one.
 ***
 
 :cherries: - features currently in development
+
 :x: - won't implement
