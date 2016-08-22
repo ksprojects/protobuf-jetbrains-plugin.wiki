@@ -25,6 +25,8 @@ Need more? Please create an issue or vote for the existing one.
 
 ***
 
+:white_check_mark: - implemented
+
 :cherries: - features currently in development
 
 :x: - won't implement
