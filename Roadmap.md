@@ -10,9 +10,9 @@ Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 | 6  | **Resolving references**                                | :white_check_mark: | 0.4.0            |
 | 7  | Find Usages                                             | :white_check_mark: | 0.4.0            |
 | 8  | Detect and disable conflicting plugins                  | :white_check_mark: | 0.5.0            |
-| 9  | Custom proto lookup path(s) (option `-I` of `protoc`)   | :cherries:         | 0.5.0            |
-|    | Inspection: tags numbers                                |                    |                  |
-|    | Type Search (Ctrl+N)                                    |                    |                  |
+| 9  | Custom proto include path(s) (option `-I` of `protoc`)  | :white_check_mark: | 0.5.0            |
+| 10 | Inspection: tags numbers                                | :white_check_mark: | 0.5.0            |
+|    | Type Search (Ctrl+N)                                    | :cherries:         | 0.7.0            |
 |    | Rename refactoring                                      |                    |                  |
 |    | Reference completion                                    |                    |                  |
 |    | Keyword completion                                      |                    |                  |
