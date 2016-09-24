@@ -12,12 +12,13 @@ Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 | 8  | Detect and disable conflicting plugins                  | :white_check_mark: | 0.5.0            |
 | 9  | Custom proto include path(s) (option `-I` of `protoc`)  | :white_check_mark: | 0.5.0            |
 | 10 | Inspection: tags numbers                                | :white_check_mark: | 0.5.0            |
+| 11 | Support for IDEA 13 and other compatible products       | :white_check_mark: | 0.6.0            |
 |    | Type Search (Ctrl+N)                                    | :cherries:         | 0.7.0            |
-|    | Rename refactoring                                      |                    |                  |
-|    | Reference completion                                    |                    |                  |
-|    | Keyword completion                                      |                    |                  |
 |    | Options reference resolving                             |                    |                  |
 |    | Unresolved reference errors                             |                    |                  |
+|    | Keyword completion                                      |                    |                  |
+|    | Reference completion                                    |                    |                  |
+|    | Rename refactoring                                      |                    |                  |
 |    | Include comments in structure view element popup        |                    |                  |
 
 
