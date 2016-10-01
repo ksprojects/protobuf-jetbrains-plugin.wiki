@@ -7,7 +7,7 @@ Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 | 3  | Brace Matching                                          | :white_check_mark: | 0.2.0            |
 | 4  | Commenter                                               | :white_check_mark: | 0.2.0            |
 | 5  | Code Formatting                                         | :white_check_mark: | 0.3.0            |
-| 6  | **Resolving references**                                | :white_check_mark: | 0.4.0            |
+| 6  | Resolving references                                    | :white_check_mark: | 0.4.0            |
 | 7  | Find Usages                                             | :white_check_mark: | 0.4.0            |
 | 8  | Detect and disable conflicting plugins                  | :white_check_mark: | 0.5.0            |
 | 9  | Custom proto include path(s) (option `-I` of `protoc`)  | :white_check_mark: | 0.5.0            |
