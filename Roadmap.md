@@ -12,7 +12,7 @@ Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 | 8  | Detect and disable conflicting plugins                  | :white_check_mark: | 0.5.0            |
 | 9  | Custom proto include path(s) (option `-I` of `protoc`)  | :white_check_mark: | 0.5.0            |
 | 10 | Inspection: tags numbers                                | :white_check_mark: | 0.5.0            |
-| 11 | Support for IDEA 13 and other compatible products       | :white_check_mark: | 0.6.0            |
+| 11 | Support for IDEA 13 and other compatible products       | :white_check_mark: | 0.6.0*           |
 | 12 | Type Search (Ctrl+N)                                    | :white_check_mark: | 0.7.0            |
 |    | Options reference resolving                             | :cherries:         | 0.8.0            |
 |    | Unresolved reference errors                             |                    |                  |
@@ -21,6 +21,7 @@ Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 |    | Rename refactoring                                      |                    |                  |
 |    | Include comments in structure view element popup        |                    |                  |
 
+* - Version 0.6.0 is the last one (and the only one) that provides support for IntelliJ IDEA 13 ... 15. Other versions are compatible with IntelliJ IDEA 2016.1 and higher versions.
 
 Need more? Please create an issue or vote for the existing one.
 
