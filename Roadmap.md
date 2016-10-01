@@ -23,7 +23,7 @@ Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 
 \* - Version 0.6.0 is the last one (and the only one) that provides support for IntelliJ IDEA 13 ... 15. Other versions are compatible with IntelliJ IDEA 2016.1 and higher versions.
 
-Need more? Please create an issue or vote for the existing one.
+Need more? Please [create an issue](https://github.com/protostuff/protobuf-jetbrains-plugin/issues) or vote for the existing one.
 
 ***
 
