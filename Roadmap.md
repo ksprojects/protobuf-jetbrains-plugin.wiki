@@ -1,6 +1,7 @@
 Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 
-h2. Target: 1.0
+Target: 1.0
+-----------
 
 | #  | Feature                                                 |                    | Release          |
 |----|---------------------------------------------------------|--------------------|------------------|
@@ -24,7 +25,8 @@ h2. Target: 1.0
 
 \* Version 0.6.0 is the last one (and the only one) that provides support for IntelliJ IDEA 13 ... 15. Other versions are compatible with IntelliJ IDEA 2016.1 and higher versions.
 
-h2. Target: 2.0
+Target: 2.0
+-----------
 
 | #  | Feature                                                 |                    | Release          |
 |----|---------------------------------------------------------|--------------------|------------------|
