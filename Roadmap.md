@@ -1,5 +1,7 @@
 Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 
+h2. Target: 1.0
+
 | #  | Feature                                                 |                    | Release          |
 |----|---------------------------------------------------------|--------------------|------------------|
 | 1  | Syntax Highlighting                                     | :white_check_mark: | 0.1.0            |
@@ -19,9 +21,15 @@ Releases: https://github.com/protostuff/protobuf-jetbrains-plugin/releases
 |    | Keyword completion                                      |                    |                  |
 |    | Reference completion                                    |                    |                  |
 |    | Rename refactoring                                      |                    |                  |
-|    | Include comments in structure view element popup        |                    |                  |
 
-\* - Version 0.6.0 is the last one (and the only one) that provides support for IntelliJ IDEA 13 ... 15. Other versions are compatible with IntelliJ IDEA 2016.1 and higher versions.
+\* Version 0.6.0 is the last one (and the only one) that provides support for IntelliJ IDEA 13 ... 15. Other versions are compatible with IntelliJ IDEA 2016.1 and higher versions.
+
+h2. Target: 2.0
+
+| #  | Feature                                                 |                    | Release          |
+|----|---------------------------------------------------------|--------------------|------------------|
+|    | Include comments in structure view element popup        |                    |                  |
+|    |                                                         |                    |                  |
 
 Need more? Please [create an issue](https://github.com/protostuff/protobuf-jetbrains-plugin/issues) or vote for the existing one.
 
