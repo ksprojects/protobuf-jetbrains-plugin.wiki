@@ -19,6 +19,7 @@ Target: 1.0
 | 12 | Type Search (Ctrl+N)                                    | :white_check_mark: | 0.7.0            |
 |    | Options reference resolving                             | :cherries:         | 0.8.0            |
 |    | Unresolved reference errors                             |                    |                  |
+|    | Spell checker support                                   |                    |                  |
 |    | Keyword completion                                      |                    |                  |
 |    | Reference completion                                    |                    |                  |
 |    | Rename refactoring                                      |                    |                  |
