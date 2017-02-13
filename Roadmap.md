@@ -32,7 +32,7 @@ Target: 2.0
 | #  | Feature                                                 |                    | Release          |
 |----|---------------------------------------------------------|--------------------|------------------|
 |    | Include comments in structure view element popup        |                    |                  |
-|    |                                                         |                    |                  |
+|    | [Navigation between proto and java code][1]             |                    |                  |
 
 Need more? Please [create an issue](https://github.com/protostuff/protobuf-jetbrains-plugin/issues) or vote for the existing one.
 
@@ -43,3 +43,5 @@ Need more? Please [create an issue](https://github.com/protostuff/protobuf-jetbr
 :cherries: - features currently in development
 
 :x: - won't implement
+
+[1]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/31
