@@ -17,8 +17,10 @@ Target: 1.0
 | 10 | Inspection: tags numbers                                | :white_check_mark: | 0.5.0            |
 | 11 | Support for IDEA 13 and other compatible products       | :white_check_mark: | 0.6.0*           |
 | 12 | Type Search (Ctrl+N)                                    | :white_check_mark: | 0.7.0            |
-|    | Options reference resolving                             | :cherries:         | 0.8.0            |
-|    | Unresolved reference errors                             |                    |                  |
+| 13 | [Options reference resolving][5]                        | :white_check_mark: | 0.8.0            |
+| 14 | [Proto file rename refactoring][3]                      | :white_check_mark: | 0.8.0            |
+| 15 | [Syntax validation for proto2/proto3][4]                | :white_check_mark: | 0.8.0            |
+|    | Unresolved reference errors                             | :cherries:         |                  |
 |    | Spell checker support                                   |                    |                  |
 |    | Keyword completion                                      |                    |                  |
 |    | Reference completion                                    |                    |                  |
@@ -46,3 +48,6 @@ Need more? Please [create an issue][2] or vote for an existing one.
 
 [1]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/31
 [2]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues
+[3]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/41
+[4]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/39
+[5]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/37
