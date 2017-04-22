@@ -20,8 +20,8 @@ Target: 1.0
 | 13 | [Options reference resolving][5]                        | :white_check_mark: | 0.8.0            |
 | 14 | [Proto file rename refactoring][3]                      | :white_check_mark: | 0.8.0            |
 | 15 | [Syntax validation for proto2/proto3][4]                | :white_check_mark: | 0.8.0            |
-|    | [Rename refactoring][46]                                | :cherries:         |                  |
-|    | [Search for usages for custom options][44]              | :cherries:         |                  |
+| 16 | [Rename refactoring][46]                                | :cherries:         |                  |
+| 17 | [Search for usages for custom options][44]              | :cherries:         |                  |
 |    | [Highlight unresolved reference errors][45]             |                    |                  |
 |    | Spell checker support                                   |                    |                  |
 |    | Keyword completion                                      |                    |                  |
