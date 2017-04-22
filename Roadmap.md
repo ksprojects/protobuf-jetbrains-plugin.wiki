@@ -20,7 +20,9 @@ Target: 1.0
 | 13 | [Options reference resolving][5]                        | :white_check_mark: | 0.8.0            |
 | 14 | [Proto file rename refactoring][3]                      | :white_check_mark: | 0.8.0            |
 | 15 | [Syntax validation for proto2/proto3][4]                | :white_check_mark: | 0.8.0            |
-|    | Unresolved reference errors                             | :cherries:         |                  |
+|    | [Search for usages for custom options][44]              | :cherries:         |                  |
+|    | [Highlight unresolved reference errors][45]             | :cherries:         |                  |
+|    | [Rename refactoring][46]                                |                    |                  |
 |    | Spell checker support                                   |                    |                  |
 |    | Keyword completion                                      |                    |                  |
 |    | Reference completion                                    |                    |                  |
@@ -51,3 +53,6 @@ Need more? Please [create an issue][2] or vote for an existing one.
 [3]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/41
 [4]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/39
 [5]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/37
+[44]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/44 
+[45]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/45
+[46]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/46
