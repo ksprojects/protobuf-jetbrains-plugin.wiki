@@ -22,13 +22,12 @@ Target: 1.0
 | 15 | [Syntax validation for proto2/proto3][4]                | :white_check_mark: | 0.8.0   |
 | 16 | [Rename refactoring][46]                                | :white_check_mark: | 0.9.0   |
 | 17 | [Search for usages for custom options][44]              | :white_check_mark: | 0.9.0   |
-|    | [Collapse code blocks][52]                              | :cherries:         |         |
-|    | [Highlight unresolved reference errors][45]             | :cherries:         |         |
+| 18 | [Collapse code blocks][52]                              | :white_check_mark: | 0.10.0  |
+| 19 | [Highlight unresolved reference errors][45]             | :white_check_mark: | 0.10.0  |
+| 20 | [Bug reporting][58]                                     | :white_check_mark: | 0.10.0  |
+|    | [Spell checker support][28]                             | :cherries:         |         |
 |    | [Code completion][51]                                   |                    |         |
-|    | Spell checker support                                   |                    |         |
-|    | Keyword completion                                      |                    |         |
-|    | Reference completion                                    |                    |         |
-|    | Rename refactoring                                      |                    |         |
+
 
 
 \* Version 0.6.0 is the last one (and the only one) that provides support for IntelliJ IDEA 13 ... 15. Other versions are compatible with IntelliJ IDEA 2016.1 and higher versions.
@@ -61,3 +60,4 @@ Need more? Please [create an issue][2] or vote for an existing one.
 [46]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/46
 [51]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/51
 [52]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/52
+[58]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/58
