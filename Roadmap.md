@@ -55,6 +55,7 @@ Need more? Please [create an issue][2] or vote for an existing one.
 [3]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/41
 [4]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/39
 [5]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/37
+[28]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/28 
 [44]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/44 
 [45]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/45
 [46]: https://github.com/protostuff/protobuf-jetbrains-plugin/issues/46
