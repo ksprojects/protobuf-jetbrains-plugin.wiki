@@ -26,8 +26,8 @@ Target: 1.0
 | 19 | [Highlight unresolved reference errors][45]             | :white_check_mark: | 0.10.0  |
 | 20 | [Bug reporting][58]                                     | :white_check_mark: | 0.10.0  |
 | 21 | Support for Google Protobuf 3.6.0                       | :white_check_mark: | 0.11.0  |
-|    | [Spell checker support][28]                             | :cherries:         |         |
-|    | [Code completion][51]                                   |                    |         |
+| 22 | [Spell checker support][28]                             | :white_check_mark: | 0.12.0  |
+|    | [Code completion][51]                                   | :cherries:         |         |
 
 
 
